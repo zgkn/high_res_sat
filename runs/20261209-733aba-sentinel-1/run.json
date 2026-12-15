@@ -1,0 +1,44 @@
+{
+ "id": "20261209-733aba-sentinel-1",
+ "series": true,
+ "label": "13.45N 107.23E zoom-in",
+ "source": "sentinel-1",
+ "satellite": "Sentinel-1 D",
+ "date": "2026-12-09",
+ "bbox": [
+  106.979,
+  13.195,
+  107.479,
+  13.695
+ ],
+ "tiles": [
+  "D18"
+ ],
+ "coverage": 80.0,
+ "cloud_meta": null,
+ "cloud_scl": null,
+ "shadow_scl": null,
+ "fallback": false,
+ "reason": "series frame: every date with full coverage, any cloud",
+ "composites": [
+  "radar"
+ ],
+ "size": [
+  2431,
+  2500
+ ],
+ "scenes_found": 3,
+ "dates_considered": 2,
+ "inputs": {
+  "start_date": "2026-12-08",
+  "end_date": "2026-12-15",
+  "max_cloud": 100.0,
+  "accept_cloud": 100.0,
+  "max_px": 2500,
+  "pick": "latest_acceptable",
+  "tc_style": "soft",
+  "min_coverage": 75.0
+ },
+ "generated": "2026-12-15T08:32:17+00:00",
+ "run_url": "https://github.com/zgkn/high_res_sat/actions/runs/49498222956"
+}

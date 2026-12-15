@@ -1,0 +1,3 @@
+date,tiles,coverage_pct,cloud_meta_pct,cloud_scl_pct,shadow_scl_pct,acceptable,chosen
+2026-12-07,46QHD 46QHE 47QKU 47QKV,100.0,13.2,0.0,0.0,yes,yes
+2026-12-12,46QHD 46QHE 47QKU 47QKV,100.0,0.1,0.3,0.0,yes,yes

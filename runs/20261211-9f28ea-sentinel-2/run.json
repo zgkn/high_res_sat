@@ -1,0 +1,46 @@
+{
+ "id": "20261211-9f28ea-sentinel-2",
+ "series": true,
+ "label": "14.08N 100.65E zoom-in",
+ "source": "sentinel-2",
+ "satellite": "Sentinel-2",
+ "date": "2026-12-11",
+ "bbox": [
+  100.403,
+  13.831,
+  100.903,
+  14.331
+ ],
+ "tiles": [
+  "47PPR",
+  "47PQR"
+ ],
+ "coverage": 100.0,
+ "cloud_meta": 33.3,
+ "cloud_scl": 28.0,
+ "shadow_scl": 8.0,
+ "fallback": false,
+ "reason": "series frame: every date with full coverage, any cloud",
+ "composites": [
+  "truecolour",
+  "swir"
+ ],
+ "size": [
+  2425,
+  2500
+ ],
+ "scenes_found": 2,
+ "dates_considered": 1,
+ "inputs": {
+  "start_date": "2026-12-07",
+  "end_date": "2026-12-14",
+  "max_cloud": 100.0,
+  "accept_cloud": 100.0,
+  "max_px": 2500,
+  "pick": "latest_acceptable",
+  "tc_style": "soft",
+  "min_coverage": 90.0
+ },
+ "generated": "2026-12-14T14:33:33+00:00",
+ "run_url": "https://github.com/zgkn/high_res_sat/actions/runs/49310228236"
+}

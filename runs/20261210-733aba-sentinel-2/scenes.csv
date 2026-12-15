@@ -1,0 +1,4 @@
+date,tiles,coverage_pct,cloud_meta_pct,cloud_scl_pct,shadow_scl_pct,acceptable,chosen
+2026-12-10,48PYA 48PYV,78.1,8.6,3.9,6.0,yes,yes
+2026-12-12,48PYA 48PYV,77.6,29.0,38.1,9.3,yes,yes
+2026-12-15,48PYA 48PYV,77.0,6.4,0.5,1.2,yes,yes

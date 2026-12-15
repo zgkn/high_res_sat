@@ -1,0 +1,45 @@
+{
+ "id": "20261209-79b3d9-landsat",
+ "series": true,
+ "label": "17.12N 96.75E zoom-in",
+ "source": "landsat",
+ "satellite": "Landsat 8",
+ "date": "2026-12-09",
+ "bbox": [
+  96.495,
+  16.87,
+  96.995,
+  17.37
+ ],
+ "tiles": [
+  "132048"
+ ],
+ "coverage": 100.0,
+ "cloud_meta": 3.7,
+ "cloud_scl": 0.3,
+ "shadow_scl": 0.1,
+ "fallback": false,
+ "reason": "series frame: every date with full coverage, any cloud",
+ "composites": [
+  "truecolour",
+  "swir"
+ ],
+ "size": [
+  2389,
+  2500
+ ],
+ "scenes_found": 1,
+ "dates_considered": 1,
+ "inputs": {
+  "start_date": "2026-12-07",
+  "end_date": "2026-12-14",
+  "max_cloud": 100.0,
+  "accept_cloud": 100.0,
+  "max_px": 2500,
+  "pick": "latest_acceptable",
+  "tc_style": "soft",
+  "min_coverage": 90.0
+ },
+ "generated": "2026-12-14T14:43:42+00:00",
+ "run_url": "https://github.com/zgkn/high_res_sat/actions/runs/49312329057"
+}

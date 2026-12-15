@@ -1,0 +1,4 @@
+date,tiles,coverage_pct,cloud_meta_pct,cloud_scl_pct,shadow_scl_pct,acceptable,chosen
+2026-12-09,47PNT 47PPT 47QNU 47QPU,96.5,0.1,0.0,0.0,yes,yes
+2026-12-11,47PNT 47PPT 47QNU 47QPU,96.2,1.5,0.1,0.0,yes,yes
+2026-12-14,47PNT 47PPT 47QNU 47QPU,95.9,21.9,15.5,2.2,yes,yes
